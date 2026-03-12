@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">NPTEL Cybersecurity and Privacy Certificate</title>
+  <desc id="desc">Illustrated certificate image for NPTEL Cybersecurity and Privacy course completion.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <rect x="44" y="44" width="1112" height="712" rx="24" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+  <rect x="68" y="68" width="1064" height="664" rx="18" fill="none" stroke="#0ea5e9" stroke-width="4" />
+
+  <text x="600" y="155" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#0f172a">NPTEL</text>
+  <text x="600" y="205" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" fill="#334155">National Programme on Technology Enhanced Learning</text>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="48" font-weight="700" fill="#0c4a6e">Certificate of Completion</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" fill="#475569">This certifies that</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Segoe UI, Arial" font-size="46" font-weight="800" fill="#0f172a">CHANDRU K</text>
+  <text x="600" y="475" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" fill="#475569">has successfully completed the course</text>
+  <text x="600" y="525" text-anchor="middle" font-family="Segoe UI, Arial" font-size="36" font-weight="700" fill="#0c4a6e">Cybersecurity and Privacy</text>
+
+  <line x1="180" y1="640" x2="420" y2="640" stroke="#64748b" stroke-width="2" />
+  <text x="300" y="668" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" fill="#475569">Course Coordinator</text>
+
+  <line x1="780" y1="640" x2="1020" y2="640" stroke="#64748b" stroke-width="2" />
+  <text x="900" y="668" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" fill="#475569">Date of Issue</text>
+
+  <circle cx="1030" cy="235" r="70" fill="none" stroke="url(#gold)" stroke-width="10" />
+  <circle cx="1030" cy="235" r="48" fill="#fff7ed" stroke="#f59e0b" stroke-width="3" />
+  <text x="1030" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#92400e">NPTEL</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e0f2fe"/>
+  <rect x="40" y="40" width="720" height="420" rx="18" fill="#ffffff" stroke="#0ea5e9" stroke-width="4"/>
+  <text x="400" y="195" text-anchor="middle" font-family="Segoe UI, Arial" font-size="40" fill="#0c4a6e" font-weight="700">NPTEL</text>
+  <text x="400" y="245" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" fill="#0c4a6e" font-weight="700">Cyber Security & Privacy</text>
+  <text x="400" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" fill="#334155">Certification</text>
+</svg>
